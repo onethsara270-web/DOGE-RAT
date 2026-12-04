@@ -9,6 +9,15 @@
   "scripts": {
     "start": "node index.js"
   },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "body-parser": "^2.4.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "node-telegram-bot-api": "^2.5.0",
+    "uuid": "^14.0.3",
+    "ws": "^8.23.1"
+  },
   "author": "fixo dev",
   "license": "ISC"
 }
